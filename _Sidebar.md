@@ -9,4 +9,4 @@
 
 **Comunidade de Desenvolvimento**
   * [Como Contribuir](https://github.com/CodeCollegeGroup/FeedBackFramework/wiki/how_to_contribute)
-  * [Como Contribuir](https://github.com/CodeCollegeGroup/FeedBackFramework/wiki/stylesheet)
+  * [Folha de Estilo](https://github.com/CodeCollegeGroup/FeedBackFramework/wiki/stylesheet)
