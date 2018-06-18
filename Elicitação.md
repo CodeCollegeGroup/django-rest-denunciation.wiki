@@ -24,6 +24,3 @@ Como resultado dessa analise definiu-se que seria construído um módulo referen
 
 * **Brainstorming
 Esta técnica será aplicada por ser uma forma orgânica de se elicitar requisitos baseando-se em objetios encontrados durante a elicitação do projeto CodeCollege.
-
-* **Introspecção
-A introspecção será usada como uma forma de imaginar as necessidades que essa solução busca suprir.
