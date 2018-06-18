@@ -8,11 +8,12 @@
 
 ## Diagrama de Classes - Versão 2.0
 
-[Versão 2.0](https://github.com/CodeCollegeGroup/FeedBackFramework/wiki/images/DiagramaDeClasses-2.jpg)
+![Versão 2.0](https://github.com/CodeCollegeGroup/FeedBackFramework/wiki/images/DiagramaDeClasses-2.jpg)
 
-[Ampliar Imagem](https://github.com/CodeCollegeGroup/FeedBackFramework/wiki/images/DiagramaDeClasses-2.png)
+[Ampliar Imagem](https://github.com/CodeCollegeGroup/FeedBackFramework/wiki/images/DiagramaDeClasses-2.jpg)
 
 ## Histórico de Revisões
 
 [Versão 1.0](https://github.com/CodeCollegeGroup/FeedBackFramework/wiki/images/DiagramaDeClasses-1.png)
+
 [Versão 0](https://github.com/CodeCollegeGroup/FeedBackFramework/wiki/images/DiagramaDeClasses-0.png)
