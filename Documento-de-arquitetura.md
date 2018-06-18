@@ -81,4 +81,4 @@ A confiabilidade é assegurada pela cobertura de teste, mínima, de 80%.
 
 #### 5.1 Diagrama de Classe (V1.1)
 
-<img src="https://github.com/CodeCollegeGroup/django-rest-denunciation/wiki/images/DiagramaDeClasses-20.png" />
+<img src="https://github.com/CodeCollegeGroup/django-rest-denunciation/wiki/images/DiagramaDeClasses-20.jpg" />
