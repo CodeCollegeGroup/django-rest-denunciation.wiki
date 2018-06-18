@@ -4,7 +4,7 @@
 |:----:| ----------- |:------:| ----------------- |
 | **20/05/18** | Iasmin Mendes, Francisco, Vinicius | 0  | Modelo Inicial do Diagrama de Classe  |
 | **20/05/18** | Iasmin Mendes e Vinicus Bernardo | 1.0  | Adição do Domínio e Modelagem da denuncia  |
-| **16/06/18** | Daniel Marques, Bruno Matias e Francisco Wallacy | 2.0 | Adição do denunciador, categoria e denunciável |
+| **16/06/18** | Daniel Marques, Bruno Matias, Carlos Aragon e Francisco Wallacy | 2.0 | Adição do denunciador, categoria e denunciável |
 
 ## Diagrama de Classes - Versão 2.0
 
