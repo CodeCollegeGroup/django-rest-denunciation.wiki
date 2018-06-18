@@ -30,12 +30,12 @@ O presente documento limita-se a fornecer uma visão estrutural segundo a arquit
 
 <p align="justify">A  arquitetura utilizada será a Representational State Transfer (REST), própria para APIs Web. É um padrão arquitetural que baseado em uma série de princípios que definem como recursos web são definidos e endereçados. Por isso o REST é uma alternativa a SOAP e ao JavaScript Object Notation (JSON). 
 
-<br><br>Uma aplicação REST é caracterizada por:<br>
+<br>**Uma aplicação REST é caracterizada por:**<br>
 <br>Estado e funcionalidades são divididos em recursos distribuídos.<br>
 <br>Todos os recursos são endereçados de forma única usando um grupo mínimo e uniforme de comandos(tipicamente comandos HTTP de GET, POST, PUT ou DELETE).<br>
 <br>O protocolo é cliente/servidor, stateless, uniforme e com suporte para cache.<br>
 
-<img src="https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/rest_messages.jpg" width=800></img>
+<img src="https://github.com/CodeCollegeGroup/django-rest-denunciation/wiki/images/rest_messages.jpg" width=800></img>
 <center> <strong>Imagem 1: </strong> Diagrama do funcionamento REST</center>
 
 #### 2.1 Model
