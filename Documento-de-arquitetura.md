@@ -22,15 +22,15 @@
 
 Este documento utiliza uma série de percepções arquiteturais diferentes para ilustrar aspectos do sistema e com isso apresentar uma visão geral da arquitetura. Sua intenção é capturar e transmitir as decisões significativas do ponto de vista da arquitetura que foram tomadas em relação ao sistema.
 
-## 1.2   Escopo
+## 2   Escopo
 
-### 2. Representação da Arquitetura
+### 2.1 Representação da Arquitetura
 
 O presente documento limita-se a fornecer uma visão estrutural segundo a arquitetura que será utilizada pelo sistema. Nele, poderão ser visualizados os seguintes tipos de visões estruturais: A visão de Lógica, de Processo, de Implantação e, finalmente, de Implementação.  Além disso, buscará descrever as camadas segundo sua contextualização dentro da estrutura arquitetural.
 
 <p align="justify">O projeto se utilizara do framework Django REST, ferramenta propria para a criação de APIs Web, esse framework se utiiza de uma mescla da arquitetura REST em conjunto com o MT, do MTV nativo do Django. O REST é um padrão arquitetural que baseado em uma série de princípios que definem como recursos web são definidos e endereçados. Ja o MTV é uma adaptação do MVC para o Django. 
 
-<br>**A arquitetura REST é caracterizada por:**<br>
+#### 2.2 Arquitetura REST
 <br>Estado e funcionalidades são divididos em recursos distribuídos.<br>
 <br>Todos os recursos são endereçados de forma única usando um grupo mínimo e uniforme de comandos(tipicamente comandos HTTP de GET, POST, PUT ou DELETE).<br>
 <br>O protocolo é cliente/servidor, stateless, uniforme e com suporte para cache.<br>
@@ -38,7 +38,7 @@ O presente documento limita-se a fornecer uma visão estrutural segundo a arquit
 <img src="https://github.com/CodeCollegeGroup/django-rest-denunciation/wiki/images/rest_messages.jpg" width=800></img>
 <center> <strong>Imagem 1: </strong> Diagrama do funcionamento REST</center>
 
-<br>**Funcionamento do MTV:**<br>
+#### 2.3 Arquitetura MTV
 O MTV separa o projeto estruturalmente em três partes:<br>
 <br>Model<br>Template<br>View  
 
@@ -70,18 +70,18 @@ A linguagem utilizada na aplicação é o Python (versão 3) com a utilização 
 ### Confiabilidade
 A confiabilidade é assegurada pela cobertura de teste, mínima, de 80%.
 
-### 5. Visão Lógica
+### 4. Visão Lógica
 
 <p align="justify">O sistema utiliza a base da arquitetura MTV e REST, para criar um ambiente propicio ao desenvolvimento de APIs.
 
-#### 5.2 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
+#### 4.1 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 
 <img src="https://github.com/CodeCollegeGroup/django-rest-denunciation/wiki/images/image2.jpg" ></img>
 <center><strong>Imagem 4: </strong> Arquitetura MVT do Django </center>
 
 
-### 6. Visão de Implementação
+### 5 Visão de Implementação
 
-#### 6.1 Diagrama de Classe (V1.1)
+#### 5.1 Diagrama de Classe (V1.1)
 
 <img src="https://github.com/CodeCollegeGroup/django-rest-denunciation/wiki/images/DiagramaDeClasses-20.png" />
