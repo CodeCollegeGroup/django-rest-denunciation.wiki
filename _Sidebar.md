@@ -4,6 +4,7 @@
 * [Concepção](https://github.com/CodeCollegeGroup/FeedBackFramework/wiki/Concep%C3%A7%C3%A3o)
 * [Requistos](https://github.com/CodeCollegeGroup/FeedBackFramework/wiki/decisions_meeting)
 * [Embasamento teórico](https://github.com/CodeCollegeGroup/django-rest-denunciation/wiki/embasamento-teorico)
+* [Plano de Elicitação](https://github.com/CodeCollegeGroup/django-rest-denunciation/wiki/Elicitação)
 ---
 **Modelagem**
   * [ ] [Diagrama de Classe](https://github.com/CodeCollegeGroup/FeedBackFramework/wiki/Diagrama-de-Classe)
