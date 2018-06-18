@@ -9,12 +9,9 @@
 
 [1. Introdução](#:introdução)<br>
 [2. Representação da Arquitetura](#:representaçã:d:arquitetura)<br>
-[3. Metas e Restrições de Arquitetura](#:meta:restriçõe:d:arquitetura)<br>
-[4. Visão de Casos de Uso](#:visã:d:caso:d:uso)<br>
-[5. Visão Lógica](#:visã:lógica)<br>
-[6. Visão de Implementação](#:visã:d:implementação)<br>
-[7. Tamanho e Desempenho](#:tamanh:desempenho)<br>
-[8. Qualidade](#:qualidade)<br>
+[3. Metas e Restrições de Arquitetura](#:meta:restriçõe:d:arquitetura)<
+[4. Visão Lógica](#:visã:lógica)<br>
+[5. Visão de Implementação](#:visã:d:implementação)<br>
 
 ## 1. Introdução
 
@@ -30,7 +27,7 @@ O presente documento limita-se a fornecer uma visão estrutural segundo a arquit
 
 <p align="justify">O projeto se utilizara do framework Django REST, ferramenta propria para a criação de APIs Web, esse framework se utiiza de uma mescla da arquitetura REST em conjunto com o MT, do MTV nativo do Django. O REST é um padrão arquitetural que baseado em uma série de princípios que definem como recursos web são definidos e endereçados. Ja o MTV é uma adaptação do MVC para o Django. 
 
-#### 2.2 Arquitetura REST
+### 2.2 Arquitetura REST
 <br>Estado e funcionalidades são divididos em recursos distribuídos.<br>
 <br>Todos os recursos são endereçados de forma única usando um grupo mínimo e uniforme de comandos(tipicamente comandos HTTP de GET, POST, PUT ou DELETE).<br>
 <br>O protocolo é cliente/servidor, stateless, uniforme e com suporte para cache.<br>
@@ -38,7 +35,7 @@ O presente documento limita-se a fornecer uma visão estrutural segundo a arquit
 <img src="https://github.com/CodeCollegeGroup/django-rest-denunciation/wiki/images/rest_messages.jpg" width=800></img>
 <center> <strong>Imagem 1: </strong> Diagrama do funcionamento REST</center>
 
-#### 2.3 Arquitetura MTV
+### 2.3 Arquitetura MTV
 O MTV separa o projeto estruturalmente em três partes:<br>
 <br>Model<br>Template<br>View  
 
@@ -61,13 +58,13 @@ Dessa forma, no Django, uma "view" é a  função de callback do Python (retorno
 
 ### 3. Metas e Restrições de Arquitetura
 
-### Segurança
+#### Segurança
  A API deverá prezar pela segurança dos dados da aplicação integrada, garantindo assim que não existem brechas de segurança conhecidas.
 
-### Ferramentas de Desenvolvimento
+#### Ferramentas de Desenvolvimento
 A linguagem utilizada na aplicação é o Python (versão 3) com a utilização do framework Django (versão  2.0.4).<br>Para o ambiente de desenvolvimento é utilizado a ferramenta Docker.
 
-### Confiabilidade
+#### Confiabilidade
 A confiabilidade é assegurada pela cobertura de teste, mínima, de 80%.
 
 ### 4. Visão Lógica
