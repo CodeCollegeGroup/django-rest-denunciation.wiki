@@ -9,7 +9,7 @@
 
 ## Diagrama de Classes - Versão 3.0
 
-![Versão 3.0](https://github.com/CodeCollegeGroup/FeedBackFramework/wiki/images/DiagramaDeClasses-3.jpg)
+![Versão 3.0](https://github.com/CodeCollegeGroup/FeedBackFramework/wiki/images/DiagramaDeClasses-3.png)
 
 [Ampliar Imagem](https://github.com/CodeCollegeGroup/FeedBackFramework/wiki/images/DiagramaDeClasses-2.jpg)
 
