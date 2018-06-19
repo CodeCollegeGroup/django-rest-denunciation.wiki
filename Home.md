@@ -2,7 +2,7 @@
 
 | Nome |  E-mail  |   Github  |   
 |---|---|--- |
-|Bruno Matias Casas |brunomatiascasas@hotmail.com|[@Matias0422](https://github.com/Matias0422)|  
+|Bruno Matias Casas |leguenta@hotmail.com|[@Matias0422](https://github.com/Matias0422)|  
 |Carlos Enrique Rodrigues Aragon|carlosaragon3@hotmail.com|[@carlosaragon](https://github.com/carlosaragon)| 
 |Daniel Marques Rangel | danielmarques7@hotmail.com|[@danielmarques28](https://github.com/danielmarques28)|   
 |Francisco Wallacy Coutinho Braz|z.wallacy@gmail.com|[@wallacybraz](https://github.com/wallacybraz)|
