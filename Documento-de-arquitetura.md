@@ -82,3 +82,16 @@ A confiabilidade é assegurada pela cobertura de teste, mínima, de 80%.
 #### 5.1 Diagrama de Classe (V1.1)
 
 <img src="https://github.com/CodeCollegeGroup/django-rest-denunciation/wiki/images/DiagramaDeClasses-20.jpg" />
+
+#### 5.2 Padrões de Projeto
+
+##### Decorator
+O padrão Decorator foi utilizado na forma do decorator do rest framework para que pudessem se utilizar api views básicos e mais incrementados
+ 
+##### State
+O padrão State foi aplicado na definição dos estados relativos a cada denúncia, pois entende-se que o fluxo padrão de estados desses objetos não se altera, e sim transita.
+
+##### Singleton
+O padrão Singleton foi aplicado nas models referentes aos estados de denúncia, para que não ocorresse o instanciamento de vários objetos diferentes para categorias de denuncia de um mesmo tipo.
+
+
